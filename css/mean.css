@@ -1,0 +1,36 @@
+/* body{
+    height: 100vh;
+    margin: 0;
+    background-color: #0f2027;
+    color: #00fff7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+font-family: 'Courier New', Courier, monospace;
+}
+
+.clock{
+    font-size: 30px;
+    padding: 20px 40px;
+    background-color: #1c1c1c;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0,255,255, 0.3);
+} */
+
+/* p{
+    background-color: green;
+    width: 50%;
+    font-size: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+} */
+
+.item{
+    border: solid rgba(55,88, 99, 0.3);
+    border-radius: 15px;
+    text-align: center;
+    margin:20px;
+    box-shadow:10px 12px 12px 4px black;
+    color: red;
+}
